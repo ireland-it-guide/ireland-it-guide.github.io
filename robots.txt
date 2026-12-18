@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://gp-tech-consulting.github.io/ireland-it-guide/sitemap.xml
+Sitemap: https://ireland-it-guide.github.io/sitemap.xml
